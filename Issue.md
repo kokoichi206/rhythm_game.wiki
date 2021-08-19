@@ -12,4 +12,6 @@ Issues に登録するほどでもない、疑問のようなもの
 ```
 2021-08-20 06:49:56.868 21309-21337/io.kokoichi.sample.rhythmgame D/hoge: 708
 2021-08-20 06:49:56.909 21309-21337/io.kokoichi.sample.rhythmgame D/hoge: 714
+2021-08-20 06:49:56.949 21309-21337/io.kokoichi.sample.rhythmgame D/hoge: 720
+2021-08-20 06:49:56.988 21309-21337/io.kokoichi.sample.rhythmgame D/hoge: 726
 ```
