@@ -5,4 +5,4 @@ Welcome to the rhythm_game wiki!
 
 ## Rules
 - Create a branch from main according to milestones
-- Create a child-branch according to issues chiket
+- Create a child-branch according to issues ticket
