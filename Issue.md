@@ -5,10 +5,11 @@ Issues に登録するほどでもない、疑問のようなもの
   - どうやる？
 - 位置関係のマジックナンバーを消したい
 
-## To search
+## To Check
 - Which is the better verb in this situation?
   - Tap the notes (circle)
   - Click the notes (circle)
+- How to make long press notes
 
 ## FRAME RATE がおかしい
 ログを見る限り、39-40 millisec くらい？
