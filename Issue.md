@@ -5,9 +5,15 @@ Issues に登録するほどでもない、疑問のようなもの
   - どうやる？
 - 位置関係のマジックナンバーを消したい
 
+## To search
+- Which is the better verb in this situation?
+  - Tap the notes (circle)
+  - Click the notes (circle)
 
 ## FRAME RATE がおかしい
 ログを見る限り、39-40 millisec くらい？
+
+see https://github.com/kokoichi206/rhythm_game/issues/18#issuecomment-903141521
 
 ```
 2021-08-20 06:49:56.868 21309-21337/io.kokoichi.sample.rhythmgame D/hoge: 708
