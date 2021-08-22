@@ -22,3 +22,6 @@ see https://github.com/kokoichi206/rhythm_game/issues/18#issuecomment-903141521
 2021-08-20 06:49:56.949 21309-21337/io.kokoichi.sample.rhythmgame D/hoge: 720
 2021-08-20 06:49:56.988 21309-21337/io.kokoichi.sample.rhythmgame D/hoge: 726
 ```
+
+## MEMO
+- [full screen](https://github.com/kokoichi206/rhythm_game/issues/14#issuecomment-903292061)
