@@ -6,3 +6,5 @@ Welcome to the rhythm_game wiki!
 ## Rules
 - Create a branch from main according to milestones
 - Create a child-branch according to issues ticket
+- Use class name as a TAG name of LOG
+  - [Official recommend](https://developer.android.com/reference/android/util/Log.html?hl=ja)
