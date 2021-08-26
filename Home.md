@@ -1,7 +1,9 @@
 Welcome to the rhythm_game wiki!
 
-## Info
-- [Git Graph](https://github.com/kokoichi206/rhythm_game/issues/42#issuecomment-906565509)
+## 力を入れたこと
+- Git の使い方[（Git Graph）](https://github.com/kokoichi206/rhythm_game/issues/42#issuecomment-906565509)
+- Issue を活用する
+  - Bug ([47](https://github.com/kokoichi206/rhythm_game/issues/47))
 
 ## Git　ルール
 - ブランチの育て方
