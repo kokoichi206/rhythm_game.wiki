@@ -15,7 +15,7 @@ Welcome to the rhythm_game wiki!
 ## Android ルール
 - Android 中でのログの取り方のルール
   - `Log.d(tag, message)`などの`tag`には、クラス名を使うことにする
-  - [オフィシャルがそういってる](https://developer.android.com/reference/android/util/Log.html?hl=ja)
+    - [Ref: 公式](https://developer.android.com/reference/android/util/Log.html?hl=ja)
 
 
-  - 
+
