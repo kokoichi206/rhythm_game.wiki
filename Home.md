@@ -11,6 +11,8 @@ Welcome to the rhythm_game wiki!
   - マイルストーンからは、イシューごとにブランチを切る
 - コミットログのルール
   - １行で、「prefix: comment (\#issue num)」
+- main の　push をトリガーに、apk ファイル生成とテスト実行を行う
+  - [例](https://github.com/kokoichi206/rhythm_game/actions/runs/1182074494)
 
 ## Android ルール
 - Android 中でのログの取り方のルール
